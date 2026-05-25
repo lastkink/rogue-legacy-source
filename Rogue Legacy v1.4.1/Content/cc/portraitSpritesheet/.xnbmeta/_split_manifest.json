@@ -1,0 +1,348 @@
+{
+  "AtlasWidth": 2048,
+  "AtlasHeight": 1024,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 2048,
+      "Height": 1024
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "FramePicture1_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "FramePicture10_Sprite",
+      "Index": 0,
+      "PosX": 37,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "FramePicture11_Sprite",
+      "Index": 0,
+      "PosX": 74,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "FramePicture12_Sprite",
+      "Index": 0,
+      "PosX": 111,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "FramePicture13_Sprite",
+      "Index": 0,
+      "PosX": 148,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "FramePicture14_Sprite",
+      "Index": 0,
+      "PosX": 185,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "FramePicture15_Sprite",
+      "Index": 0,
+      "PosX": 222,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "FramePicture16_Sprite",
+      "Index": 0,
+      "PosX": 259,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "FramePicture2_Sprite",
+      "Index": 0,
+      "PosX": 296,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "FramePicture3_Sprite",
+      "Index": 0,
+      "PosX": 333,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "FramePicture4_Sprite",
+      "Index": 0,
+      "PosX": 370,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "FramePicture5_Sprite",
+      "Index": 0,
+      "PosX": 407,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "FramePicture6_Sprite",
+      "Index": 0,
+      "PosX": 444,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "FramePicture7_Sprite",
+      "Index": 0,
+      "PosX": 481,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "FramePicture8_Sprite",
+      "Index": 0,
+      "PosX": 518,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "FramePicture9_Sprite",
+      "Index": 0,
+      "PosX": 555,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "Judson_Sprite",
+      "Index": 0,
+      "PosX": 592,
+      "PosY": 0,
+      "Width": 40,
+      "Height": 47
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "Gordon_Sprite",
+      "Index": 0,
+      "PosX": 633,
+      "PosY": 0,
+      "Width": 43,
+      "Height": 46
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "Kenny_Sprite",
+      "Index": 0,
+      "PosX": 677,
+      "PosY": 0,
+      "Width": 54,
+      "Height": 42
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "Teddy_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 0,
+      "Width": 48,
+      "Height": 57
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "MC_Sprite",
+      "Index": 0,
+      "PosX": 781,
+      "PosY": 0,
+      "Width": 61,
+      "Height": 54
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "Glauber_Sprite",
+      "Index": 0,
+      "PosX": 843,
+      "PosY": 0,
+      "Width": 74,
+      "Height": 59
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "StainGlassWindowBricks_Sprite",
+      "Index": 0,
+      "PosX": 918,
+      "PosY": 0,
+      "Width": 240,
+      "Height": 22
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "GiantPortrait_Sprite",
+      "Index": 0,
+      "PosX": 1159,
+      "PosY": 0,
+      "Width": 146,
+      "Height": 196
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "Portrait2_Sprite",
+      "Index": 0,
+      "PosX": 1306,
+      "PosY": 0,
+      "Width": 194,
+      "Height": 279
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "Portrait0_Sprite",
+      "Index": 0,
+      "PosX": 1501,
+      "PosY": 0,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "Portrait1_Sprite",
+      "Index": 0,
+      "PosX": 1696,
+      "PosY": 0,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "Portrait3_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 49,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "Portrait5_Sprite",
+      "Index": 0,
+      "PosX": 195,
+      "PosY": 49,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "Portrait4_Sprite",
+      "Index": 0,
+      "PosX": 390,
+      "PosY": 49,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "Portrait6_Sprite",
+      "Index": 0,
+      "PosX": 585,
+      "PosY": 58,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "Portrait7_Sprite",
+      "Index": 0,
+      "PosX": 780,
+      "PosY": 60,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "Portrait8_Sprite",
+      "Index": 0,
+      "PosX": 975,
+      "PosY": 197,
+      "Width": 194,
+      "Height": 293
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "StainGlassWindow1_Sprite",
+      "Index": 0,
+      "PosX": 1170,
+      "PosY": 280,
+      "Width": 230,
+      "Height": 340
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "StainGlassWindow2_Sprite",
+      "Index": 0,
+      "PosX": 1401,
+      "PosY": 294,
+      "Width": 230,
+      "Height": 340
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "StainGlassWindow3_Sprite",
+      "Index": 0,
+      "PosX": 1632,
+      "PosY": 294,
+      "Width": 230,
+      "Height": 340
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "StainGlassBorder_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 343,
+      "Width": 240,
+      "Height": 350
+    }
+  ]
+}

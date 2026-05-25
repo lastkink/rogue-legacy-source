@@ -1,0 +1,60 @@
+{
+  "AtlasWidth": 512,
+  "AtlasHeight": 256,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 512,
+      "Height": 256
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "NeoCornerL_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 21
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "NeoCorner_Sprite",
+      "Index": 0,
+      "PosX": 22,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 32
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "NeoBorder_Sprite",
+      "Index": 0,
+      "PosX": 44,
+      "PosY": 0,
+      "Width": 128,
+      "Height": 32
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "NeoBG_Sprite",
+      "Index": 0,
+      "PosX": 173,
+      "PosY": 0,
+      "Width": 128,
+      "Height": 128
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "NeoFG_Sprite",
+      "Index": 0,
+      "PosX": 302,
+      "PosY": 0,
+      "Width": 128,
+      "Height": 128
+    }
+  ]
+}

@@ -1,0 +1,1167 @@
+{
+  "AtlasWidth": 1024,
+  "AtlasHeight": 512,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1024,
+      "Height": 512
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "CastleAssetUrn2Part3_Sprite",
+      "Index": 1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 3
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "CastleAssetTablePart1_Sprite",
+      "Index": 0,
+      "PosX": 15,
+      "PosY": 0,
+      "Width": 4,
+      "Height": 12
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "BreakableChair1Part2_Sprite",
+      "Index": 0,
+      "PosX": 20,
+      "PosY": 0,
+      "Width": 3,
+      "Height": 29
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "CastleLogs_Sprite",
+      "Index": 0,
+      "PosX": 24,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 6
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "CastleLogs_Sprite",
+      "Index": 1,
+      "PosX": 40,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 6
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "CastleAssetCandlePart3_Sprite",
+      "Index": 1,
+      "PosX": 56,
+      "PosY": 0,
+      "Width": 8,
+      "Height": 18
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "CastleAssetUrn2Part1_Sprite",
+      "Index": 0,
+      "PosX": 65,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 14
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "CastleCorner_Sprite",
+      "Index": 0,
+      "PosX": 77,
+      "PosY": 0,
+      "Width": 10,
+      "Height": 16
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "CastleAssetUrn1Part2_Sprite",
+      "Index": 0,
+      "PosX": 88,
+      "PosY": 0,
+      "Width": 9,
+      "Height": 18
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "CastleAssetChandelier1Part2_Sprite",
+      "Index": 0,
+      "PosX": 98,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 11
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "BreakableChair1Part1_Sprite",
+      "Index": 1,
+      "PosX": 114,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 14
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "BreakableChair1Part3_Sprite",
+      "Index": 0,
+      "PosX": 127,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 14
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "CastleAssetUrn1Part1_Sprite",
+      "Index": 1,
+      "PosX": 140,
+      "PosY": 0,
+      "Width": 9,
+      "Height": 19
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "CastleFireBig2_Sprite",
+      "Index": 0,
+      "PosX": 150,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 15
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "CastleAssetFireFX1_Sprite",
+      "Index": 0,
+      "PosX": 163,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 16
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "CastleAssetUrn2Part2_Sprite",
+      "Index": 0,
+      "PosX": 176,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 13
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "CastleAssetFireFX1_Sprite",
+      "Index": 2,
+      "PosX": 192,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 18
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "CastleFireBig2_Sprite",
+      "Index": 2,
+      "PosX": 204,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 18
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "CastleFireBig2_Sprite",
+      "Index": 1,
+      "PosX": 216,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 17
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "CastleAssetKnightStatuePart4_Sprite",
+      "Index": 1,
+      "PosX": 229,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 13
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "FairyBossSymbol_Sprite",
+      "Index": 0,
+      "PosX": 246,
+      "PosY": 0,
+      "Width": 13,
+      "Height": 16
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "CastleAssetCandle2Part3_Sprite",
+      "Index": 1,
+      "PosX": 260,
+      "PosY": 0,
+      "Width": 8,
+      "Height": 27
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "CastleAssetFireFX1_Sprite",
+      "Index": 1,
+      "PosX": 269,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 18
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "BlobBossSymbol_Sprite",
+      "Index": 0,
+      "PosX": 282,
+      "PosY": 0,
+      "Width": 17,
+      "Height": 13
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "EyeballBossSymbol_Sprite",
+      "Index": 0,
+      "PosX": 300,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 15
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "CastleAssetAngelPart4_Sprite",
+      "Index": 0,
+      "PosX": 316,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 12
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "CastleAssetChandelier1Part4_Sprite",
+      "Index": 1,
+      "PosX": 337,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 22
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "CastleAssetTable2Part1_Sprite",
+      "Index": 0,
+      "PosX": 349,
+      "PosY": 0,
+      "Width": 28,
+      "Height": 9
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "CastleAssetCandlePart1_Sprite",
+      "Index": 0,
+      "PosX": 378,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 23
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "FireballBossSymbol_Sprite",
+      "Index": 0,
+      "PosX": 390,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 17
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "CastleAssetUrn1Part1_Sprite",
+      "Index": 0,
+      "PosX": 406,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 19
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "CastleAssetCandle2Part1_Sprite",
+      "Index": 0,
+      "PosX": 421,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 26
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "CastleAssetCandle2Part2_Sprite",
+      "Index": 0,
+      "PosX": 433,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 26
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "CastleAssetKnightStatuePart1_Sprite",
+      "Index": 0,
+      "PosX": 445,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 17
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "BreakableCrate1Part2_Sprite",
+      "Index": 0,
+      "PosX": 464,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 23
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "CastleCornerL_Sprite",
+      "Index": 0,
+      "PosX": 479,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 18
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "CastleAssetTable2Part2_Sprite",
+      "Index": 0,
+      "PosX": 498,
+      "PosY": 0,
+      "Width": 24,
+      "Height": 14
+    },
+    {
+      "FileName": "38.png",
+      "SpriteName": "BreakableBarrel2Part3_Sprite",
+      "Index": 0,
+      "PosX": 523,
+      "PosY": 0,
+      "Width": 26,
+      "Height": 13
+    },
+    {
+      "FileName": "39.png",
+      "SpriteName": "CastleAssetDemonStatuePart3_Sprite",
+      "Index": 0,
+      "PosX": 550,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 19
+    },
+    {
+      "FileName": "40.png",
+      "SpriteName": "CastleAssetUrn2Part3_Sprite",
+      "Index": 0,
+      "PosX": 569,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 23
+    },
+    {
+      "FileName": "41.png",
+      "SpriteName": "CastleAssetDemonStatuePart4_Sprite",
+      "Index": 1,
+      "PosX": 585,
+      "PosY": 0,
+      "Width": 27,
+      "Height": 13
+    },
+    {
+      "FileName": "42.png",
+      "SpriteName": "BreakableBarrel1Part1_Sprite",
+      "Index": 1,
+      "PosX": 613,
+      "PosY": 0,
+      "Width": 28,
+      "Height": 13
+    },
+    {
+      "FileName": "43.png",
+      "SpriteName": "CastleAssetAngelPart2_Sprite",
+      "Index": 0,
+      "PosX": 642,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 19
+    },
+    {
+      "FileName": "44.png",
+      "SpriteName": "CastleAssetSideTorch_Sprite",
+      "Index": 0,
+      "PosX": 663,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 24
+    },
+    {
+      "FileName": "45.png",
+      "SpriteName": "CastleAssetSideTorchUnlit_Sprite",
+      "Index": 0,
+      "PosX": 680,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 24
+    },
+    {
+      "FileName": "46.png",
+      "SpriteName": "CastleAssetChandelier1Part1_Sprite",
+      "Index": 0,
+      "PosX": 697,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 25
+    },
+    {
+      "FileName": "47.png",
+      "SpriteName": "BreakableChair2Part1_Sprite",
+      "Index": 1,
+      "PosX": 714,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 25
+    },
+    {
+      "FileName": "48.png",
+      "SpriteName": "CastleAssetTable2Part3_Sprite",
+      "Index": 1,
+      "PosX": 731,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 13
+    },
+    {
+      "FileName": "49.png",
+      "SpriteName": "CastleAssetCandlePart2_Sprite",
+      "Index": 0,
+      "PosX": 763,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 29
+    },
+    {
+      "FileName": "50.png",
+      "SpriteName": "CastleAssetChandelier2Part2_Sprite",
+      "Index": 1,
+      "PosX": 778,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 34
+    },
+    {
+      "FileName": "51.png",
+      "SpriteName": "BreakableBarrel1Part3_Sprite",
+      "Index": 0,
+      "PosX": 791,
+      "PosY": 0,
+      "Width": 23,
+      "Height": 18
+    },
+    {
+      "FileName": "52.png",
+      "SpriteName": "BreakableChair2Part3_Sprite",
+      "Index": 0,
+      "PosX": 815,
+      "PosY": 0,
+      "Width": 29,
+      "Height": 15
+    },
+    {
+      "FileName": "53.png",
+      "SpriteName": "BreakableBarrel1Part2_Sprite",
+      "Index": 0,
+      "PosX": 845,
+      "PosY": 0,
+      "Width": 19,
+      "Height": 23
+    },
+    {
+      "FileName": "54.png",
+      "SpriteName": "CastleAssetTablePart2_Sprite",
+      "Index": 1,
+      "PosX": 865,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 21
+    },
+    {
+      "FileName": "55.png",
+      "SpriteName": "BreakableBarrel2Part2_Sprite",
+      "Index": 0,
+      "PosX": 888,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 21
+    },
+    {
+      "FileName": "56.png",
+      "SpriteName": "CastleAssetKnightStatuePart2_Sprite",
+      "Index": 0,
+      "PosX": 911,
+      "PosY": 0,
+      "Width": 24,
+      "Height": 22
+    },
+    {
+      "FileName": "57.png",
+      "SpriteName": "CastleAssetDemonStatuePart1_Sprite",
+      "Index": 0,
+      "PosX": 936,
+      "PosY": 0,
+      "Width": 27,
+      "Height": 22
+    },
+    {
+      "FileName": "58.png",
+      "SpriteName": "LastBossSymbol_Sprite",
+      "Index": 0,
+      "PosX": 964,
+      "PosY": 0,
+      "Width": 30,
+      "Height": 20
+    },
+    {
+      "FileName": "59.png",
+      "SpriteName": "CastleAssetKnightStatuePart3_Sprite",
+      "Index": 0,
+      "PosX": 995,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 28
+    },
+    {
+      "FileName": "60.png",
+      "SpriteName": "BreakableBarrel2Part1_Sprite",
+      "Index": 1,
+      "PosX": 0,
+      "PosY": 30,
+      "Width": 32,
+      "Height": 20
+    },
+    {
+      "FileName": "61.png",
+      "SpriteName": "BreakableCrate1Part3_Sprite",
+      "Index": 0,
+      "PosX": 33,
+      "PosY": 19,
+      "Width": 28,
+      "Height": 23
+    },
+    {
+      "FileName": "62.png",
+      "SpriteName": "CastleAssetChandelier1Part3_Sprite",
+      "Index": 0,
+      "PosX": 62,
+      "PosY": 19,
+      "Width": 26,
+      "Height": 25
+    },
+    {
+      "FileName": "63.png",
+      "SpriteName": "BreakableCrate2Part1_Sprite",
+      "Index": 1,
+      "PosX": 89,
+      "PosY": 19,
+      "Width": 33,
+      "Height": 20
+    },
+    {
+      "FileName": "64.png",
+      "SpriteName": "BreakableCrate2Part2_Sprite",
+      "Index": 0,
+      "PosX": 123,
+      "PosY": 20,
+      "Width": 37,
+      "Height": 19
+    },
+    {
+      "FileName": "65.png",
+      "SpriteName": "CastleAssetBackTorch_Sprite",
+      "Index": 0,
+      "PosX": 161,
+      "PosY": 17,
+      "Width": 30,
+      "Height": 25
+    },
+    {
+      "FileName": "66.png",
+      "SpriteName": "CastleAssetBackTorchUnlit_Sprite",
+      "Index": 0,
+      "PosX": 192,
+      "PosY": 19,
+      "Width": 30,
+      "Height": 25
+    },
+    {
+      "FileName": "67.png",
+      "SpriteName": "BreakableChair2Part2_Sprite",
+      "Index": 0,
+      "PosX": 223,
+      "PosY": 18,
+      "Width": 32,
+      "Height": 24
+    },
+    {
+      "FileName": "68.png",
+      "SpriteName": "CastleAssetTablePart3_Sprite",
+      "Index": 0,
+      "PosX": 256,
+      "PosY": 28,
+      "Width": 37,
+      "Height": 21
+    },
+    {
+      "FileName": "69.png",
+      "SpriteName": "BreakableChair1Part1_Sprite",
+      "Index": 0,
+      "PosX": 294,
+      "PosY": 16,
+      "Width": 19,
+      "Height": 43
+    },
+    {
+      "FileName": "70.png",
+      "SpriteName": "BreakableCrate1Part1_Sprite",
+      "Index": 1,
+      "PosX": 314,
+      "PosY": 23,
+      "Width": 43,
+      "Height": 21
+    },
+    {
+      "FileName": "71.png",
+      "SpriteName": "CastleAssetAngelPart3_Sprite",
+      "Index": 1,
+      "PosX": 358,
+      "PosY": 24,
+      "Width": 28,
+      "Height": 33
+    },
+    {
+      "FileName": "72.png",
+      "SpriteName": "BreakableBarrel1Part1_Sprite",
+      "Index": 0,
+      "PosX": 387,
+      "PosY": 24,
+      "Width": 30,
+      "Height": 31
+    },
+    {
+      "FileName": "73.png",
+      "SpriteName": "CastleAssetDemonStatuePart2_Sprite",
+      "Index": 0,
+      "PosX": 418,
+      "PosY": 27,
+      "Width": 27,
+      "Height": 37
+    },
+    {
+      "FileName": "74.png",
+      "SpriteName": "BreakableCrate2Part1_Sprite",
+      "Index": 0,
+      "PosX": 446,
+      "PosY": 24,
+      "Width": 50,
+      "Height": 20
+    },
+    {
+      "FileName": "75.png",
+      "SpriteName": "CastleAssetAngelPart1_Sprite",
+      "Index": 0,
+      "PosX": 497,
+      "PosY": 19,
+      "Width": 29,
+      "Height": 37
+    },
+    {
+      "FileName": "76.png",
+      "SpriteName": "BreakableBarrel2Part1_Sprite",
+      "Index": 0,
+      "PosX": 527,
+      "PosY": 20,
+      "Width": 37,
+      "Height": 29
+    },
+    {
+      "FileName": "77.png",
+      "SpriteName": "CastleAssetChandelier2Part1_Sprite",
+      "Index": 0,
+      "PosX": 565,
+      "PosY": 24,
+      "Width": 38,
+      "Height": 30
+    },
+    {
+      "FileName": "78.png",
+      "SpriteName": "CastleAssetTable2Part3_Sprite",
+      "Index": 0,
+      "PosX": 604,
+      "PosY": 20,
+      "Width": 48,
+      "Height": 24
+    },
+    {
+      "FileName": "79.png",
+      "SpriteName": "CastleAssetTablePart2_Sprite",
+      "Index": 0,
+      "PosX": 653,
+      "PosY": 26,
+      "Width": 55,
+      "Height": 21
+    },
+    {
+      "FileName": "80.png",
+      "SpriteName": "CastleAssetCandlePart3_Sprite",
+      "Index": 0,
+      "PosX": 709,
+      "PosY": 26,
+      "Width": 25,
+      "Height": 47
+    },
+    {
+      "FileName": "81.png",
+      "SpriteName": "CastleAssetCandle2Part3_Sprite",
+      "Index": 0,
+      "PosX": 735,
+      "PosY": 14,
+      "Width": 25,
+      "Height": 50
+    },
+    {
+      "FileName": "82.png",
+      "SpriteName": "BreakableCrate1Part1_Sprite",
+      "Index": 0,
+      "PosX": 761,
+      "PosY": 35,
+      "Width": 43,
+      "Height": 30
+    },
+    {
+      "FileName": "83.png",
+      "SpriteName": "BreakableChair2Part1_Sprite",
+      "Index": 0,
+      "PosX": 805,
+      "PosY": 19,
+      "Width": 33,
+      "Height": 45
+    },
+    {
+      "FileName": "84.png",
+      "SpriteName": "CastleAssetFrame_Sprite",
+      "Index": 0,
+      "PosX": 839,
+      "PosY": 24,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "85.png",
+      "SpriteName": "CastleAssetFrame1_Sprite",
+      "Index": 0,
+      "PosX": 876,
+      "PosY": 23,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "86.png",
+      "SpriteName": "CastleAssetFrame2_Sprite",
+      "Index": 0,
+      "PosX": 913,
+      "PosY": 23,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "87.png",
+      "SpriteName": "CastleAssetFrame3_Sprite",
+      "Index": 0,
+      "PosX": 950,
+      "PosY": 23,
+      "Width": 36,
+      "Height": 48
+    },
+    {
+      "FileName": "88.png",
+      "SpriteName": "CastleAssetKnightStatuePart4_Sprite",
+      "Index": 0,
+      "PosX": 987,
+      "PosY": 29,
+      "Width": 28,
+      "Height": 64
+    },
+    {
+      "FileName": "89.png",
+      "SpriteName": "CastleAssetChandelier1Part4_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 51,
+      "Width": 38,
+      "Height": 48
+    },
+    {
+      "FileName": "90.png",
+      "SpriteName": "CastleAssetChandelier2Part2_Sprite",
+      "Index": 0,
+      "PosX": 39,
+      "PosY": 45,
+      "Width": 39,
+      "Height": 47
+    },
+    {
+      "FileName": "91.png",
+      "SpriteName": "CastleAssetAngelPart3_Sprite",
+      "Index": 0,
+      "PosX": 79,
+      "PosY": 45,
+      "Width": 31,
+      "Height": 62
+    },
+    {
+      "FileName": "92.png",
+      "SpriteName": "CastleAssetDemonStatuePart4_Sprite",
+      "Index": 0,
+      "PosX": 111,
+      "PosY": 40,
+      "Width": 33,
+      "Height": 61
+    },
+    {
+      "FileName": "93.png",
+      "SpriteName": "CastleBorder_Sprite",
+      "Index": 0,
+      "PosX": 145,
+      "PosY": 50,
+      "Width": 128,
+      "Height": 16
+    },
+    {
+      "FileName": "94.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 0,
+      "PosX": 274,
+      "PosY": 60,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "95.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 1,
+      "PosX": 321,
+      "PosY": 58,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "96.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 2,
+      "PosX": 368,
+      "PosY": 58,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "97.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 3,
+      "PosX": 415,
+      "PosY": 65,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "98.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 4,
+      "PosX": 462,
+      "PosY": 57,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "99.png",
+      "SpriteName": "HealingFountain_Sprite",
+      "Index": 5,
+      "PosX": 509,
+      "PosY": 57,
+      "Width": 46,
+      "Height": 61
+    },
+    {
+      "FileName": "100.png",
+      "SpriteName": "CastleAssetWeb1_Sprite",
+      "Index": 0,
+      "PosX": 556,
+      "PosY": 55,
+      "Width": 65,
+      "Height": 46
+    },
+    {
+      "FileName": "101.png",
+      "SpriteName": "SpecialItemStatue_Sprite",
+      "Index": 0,
+      "PosX": 622,
+      "PosY": 48,
+      "Width": 42,
+      "Height": 73
+    },
+    {
+      "FileName": "102.png",
+      "SpriteName": "CastleAssetWeb2_Sprite",
+      "Index": 0,
+      "PosX": 665,
+      "PosY": 74,
+      "Width": 68,
+      "Height": 60
+    },
+    {
+      "FileName": "103.png",
+      "SpriteName": "CastleAssetBookcase_Sprite",
+      "Index": 0,
+      "PosX": 734,
+      "PosY": 74,
+      "Width": 57,
+      "Height": 77
+    },
+    {
+      "FileName": "104.png",
+      "SpriteName": "CastleAssetBookCase2_Sprite",
+      "Index": 0,
+      "PosX": 792,
+      "PosY": 73,
+      "Width": 57,
+      "Height": 77
+    },
+    {
+      "FileName": "105.png",
+      "SpriteName": "CastleAssetBookCase3_Sprite",
+      "Index": 0,
+      "PosX": 850,
+      "PosY": 73,
+      "Width": 57,
+      "Height": 77
+    },
+    {
+      "FileName": "106.png",
+      "SpriteName": "CastleAssetBookCase4_Sprite",
+      "Index": 0,
+      "PosX": 908,
+      "PosY": 72,
+      "Width": 57,
+      "Height": 77
+    },
+    {
+      "FileName": "107.png",
+      "SpriteName": "CastleAssetFireplace_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 108,
+      "Width": 90,
+      "Height": 50
+    },
+    {
+      "FileName": "108.png",
+      "SpriteName": "CastleAssetFireplace_Sprite",
+      "Index": 1,
+      "PosX": 91,
+      "PosY": 108,
+      "Width": 90,
+      "Height": 50
+    },
+    {
+      "FileName": "109.png",
+      "SpriteName": "CastleFireplaceNoFire_Sprite",
+      "Index": 0,
+      "PosX": 182,
+      "PosY": 67,
+      "Width": 90,
+      "Height": 50
+    },
+    {
+      "FileName": "110.png",
+      "SpriteName": "CastleAssetWindow1_Sprite",
+      "Index": 0,
+      "PosX": 273,
+      "PosY": 122,
+      "Width": 61,
+      "Height": 86
+    },
+    {
+      "FileName": "111.png",
+      "SpriteName": "CastleAssetWindow2_Sprite",
+      "Index": 0,
+      "PosX": 335,
+      "PosY": 120,
+      "Width": 61,
+      "Height": 97
+    },
+    {
+      "FileName": "112.png",
+      "SpriteName": "CastleBGPillar_Sprite",
+      "Index": 0,
+      "PosX": 397,
+      "PosY": 127,
+      "Width": 48,
+      "Height": 128
+    },
+    {
+      "FileName": "113.png",
+      "SpriteName": "CastleMap_Sprite",
+      "Index": 0,
+      "PosX": 446,
+      "PosY": 127,
+      "Width": 98,
+      "Height": 66
+    },
+    {
+      "FileName": "114.png",
+      "SpriteName": "CastleDoorOpen_Sprite",
+      "Index": 0,
+      "PosX": 545,
+      "PosY": 122,
+      "Width": 97,
+      "Height": 88
+    },
+    {
+      "FileName": "115.png",
+      "SpriteName": "CastleDoor_Sprite",
+      "Index": 0,
+      "PosX": 643,
+      "PosY": 152,
+      "Width": 97,
+      "Height": 90
+    },
+    {
+      "FileName": "116.png",
+      "SpriteName": "CastleFG1_Sprite",
+      "Index": 0,
+      "PosX": 741,
+      "PosY": 152,
+      "Width": 128,
+      "Height": 128
+    },
+    {
+      "FileName": "117.png",
+      "SpriteName": "CastleBG1_Sprite",
+      "Index": 0,
+      "PosX": 870,
+      "PosY": 151,
+      "Width": 128,
+      "Height": 128
+    },
+    {
+      "FileName": "118.png",
+      "SpriteName": "LastDoor_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 159,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "119.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 0,
+      "PosX": 113,
+      "PosY": 159,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "120.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 1,
+      "PosX": 226,
+      "PosY": 218,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "121.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 2,
+      "PosX": 339,
+      "PosY": 256,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "122.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 3,
+      "PosX": 452,
+      "PosY": 211,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "123.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 4,
+      "PosX": 565,
+      "PosY": 243,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "124.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 5,
+      "PosX": 678,
+      "PosY": 281,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "125.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 6,
+      "PosX": 791,
+      "PosY": 281,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "126.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 7,
+      "PosX": 904,
+      "PosY": 280,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "127.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 8,
+      "PosX": 0,
+      "PosY": 310,
+      "Width": 112,
+      "Height": 150
+    },
+    {
+      "FileName": "128.png",
+      "SpriteName": "LastDoorOpening_Sprite",
+      "Index": 9,
+      "PosX": 113,
+      "PosY": 310,
+      "Width": 112,
+      "Height": 150
+    }
+  ]
+}

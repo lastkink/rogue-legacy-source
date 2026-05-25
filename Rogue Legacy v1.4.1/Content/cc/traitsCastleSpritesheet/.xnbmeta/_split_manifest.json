@@ -1,0 +1,1410 @@
+{
+  "AtlasWidth": 1024,
+  "AtlasHeight": 1024,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1024,
+      "Height": 1024
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "TraitsCastleTopExt_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 34
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "TraitsCastleTelescope_Sprite",
+      "Index": 0,
+      "PosX": 16,
+      "PosY": 0,
+      "Width": 44,
+      "Height": 17
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "TraitsCastleForSale_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 0,
+      "Width": 35,
+      "Height": 29
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "TraitsCastleRoofLeftmost_Sprite",
+      "Index": 0,
+      "PosX": 97,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 52
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "TraitsCastleRightWindow_Sprite",
+      "Index": 0,
+      "PosX": 129,
+      "PosY": 0,
+      "Width": 38,
+      "Height": 52
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "TraitsCastleLeftWindow_Sprite",
+      "Index": 0,
+      "PosX": 168,
+      "PosY": 0,
+      "Width": 36,
+      "Height": 55
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "TraitsCastleMidWindowTop_Sprite",
+      "Index": 0,
+      "PosX": 205,
+      "PosY": 0,
+      "Width": 53,
+      "Height": 40
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "TraitsCastleRightExt_Sprite",
+      "Index": 0,
+      "PosX": 259,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 83
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "TraitsCastleLeftExt_Sprite",
+      "Index": 0,
+      "PosX": 291,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 83
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "TraitsCastleMidWindowBottom_Sprite",
+      "Index": 0,
+      "PosX": 323,
+      "PosY": 0,
+      "Width": 53,
+      "Height": 50
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "TraitsCastleTopMid_Sprite",
+      "Index": 0,
+      "PosX": 377,
+      "PosY": 0,
+      "Width": 119,
+      "Height": 24
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "TraitsCastleTopHigh_Sprite",
+      "Index": 0,
+      "PosX": 497,
+      "PosY": 0,
+      "Width": 99,
+      "Height": 30
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "Icon_BootsLocked_Sprite",
+      "Index": 0,
+      "PosX": 597,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "Icon_Health_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 658,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "Icon_ShieldLocked_Sprite",
+      "Index": 0,
+      "PosX": 719,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "Icon_SwordLocked_Sprite",
+      "Index": 0,
+      "PosX": 780,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "Icon_EnchanterLocked_Sprite",
+      "Index": 0,
+      "PosX": 841,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "Icon_SmithyLocked_Sprite",
+      "Index": 0,
+      "PosX": 902,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "Icon_ArchitectLocked_Sprite",
+      "Index": 0,
+      "PosX": 963,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "Icon_Crit_Damage_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 35,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "Icon_Crit_Chance_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 53,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "Icon_XP_Gain_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 56,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "Icon_Display_Pause_InfoLocked_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 56,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "Icon_Gold_Gain_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 84,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "Icon_Gold_Flat_BonusLocked_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 84,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "Icon_Attack_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 51,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "Icon_Equip_UpLocked_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 25,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "Icon_Display_Boss_RoomsLocked_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 31,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "Icon_BootsMax_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "Icon_Health_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "Icon_ShieldMax_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "Icon_SwordMax_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "Icon_EnchanterMax_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "Icon_SmithyMax_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "Icon_ArchitectMax_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 61,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "Icon_Crit_Damage_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 96,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "Icon_Crit_Chance_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 114,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "38.png",
+      "SpriteName": "Icon_XP_Gain_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 117,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "39.png",
+      "SpriteName": "Icon_Display_Pause_InfoMax_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 117,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "40.png",
+      "SpriteName": "Icon_Gold_Gain_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 145,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "41.png",
+      "SpriteName": "Icon_Gold_Flat_BonusMax_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 145,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "42.png",
+      "SpriteName": "Icon_Attack_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 112,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "43.png",
+      "SpriteName": "Icon_Equip_UpMax_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 86,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "44.png",
+      "SpriteName": "Icon_Display_Boss_RoomsMax_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 92,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "45.png",
+      "SpriteName": "Icon_Boots_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "46.png",
+      "SpriteName": "Icon_Health_Up_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "47.png",
+      "SpriteName": "Icon_Shield_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "48.png",
+      "SpriteName": "Icon_Sword_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "49.png",
+      "SpriteName": "Icon_Enchanter_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "50.png",
+      "SpriteName": "Icon_Smithy_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "51.png",
+      "SpriteName": "Icon_Architect_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 122,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "52.png",
+      "SpriteName": "Icon_Crit_Damage_Up_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 157,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "53.png",
+      "SpriteName": "Icon_Crit_Chance_Up_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 175,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "54.png",
+      "SpriteName": "Icon_XP_Gain_Up_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 178,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "55.png",
+      "SpriteName": "Icon_Display_Pause_Info_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 178,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "56.png",
+      "SpriteName": "Icon_Gold_Gain_Up_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 206,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "57.png",
+      "SpriteName": "Icon_Gold_Flat_Bonus_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 206,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "58.png",
+      "SpriteName": "Icon_Attack_Up_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 173,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "59.png",
+      "SpriteName": "Icon_Equip_Up_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 147,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "60.png",
+      "SpriteName": "Icon_Display_Boss_Rooms_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 153,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "61.png",
+      "SpriteName": "Icon_DeathDefy_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "62.png",
+      "SpriteName": "Icon_DeathDefyLocked_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "63.png",
+      "SpriteName": "Icon_DeathDefyMax_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "64.png",
+      "SpriteName": "Icon_Haggle_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "65.png",
+      "SpriteName": "Icon_HaggleLocked_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "66.png",
+      "SpriteName": "Icon_HaggleMax_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "67.png",
+      "SpriteName": "Icon_InvulnTimeUp_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 183,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "68.png",
+      "SpriteName": "Icon_InvulnTimeUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 218,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "69.png",
+      "SpriteName": "Icon_InvulnTimeUpMax_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 236,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "70.png",
+      "SpriteName": "Icon_MagicDmgUp_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 239,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "71.png",
+      "SpriteName": "Icon_MagicDmgUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 239,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "72.png",
+      "SpriteName": "Icon_MagicDmgUpMax_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 267,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "73.png",
+      "SpriteName": "Icon_ManaCostDown_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 267,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "74.png",
+      "SpriteName": "Icon_ManaCostDownLocked_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 234,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "75.png",
+      "SpriteName": "Icon_ManaCostDownMax_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 208,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "76.png",
+      "SpriteName": "Icon_ManaUp_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 214,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "77.png",
+      "SpriteName": "Icon_ManaUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "78.png",
+      "SpriteName": "Icon_ManaUpMax_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "79.png",
+      "SpriteName": "Icon_PotionUp_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "80.png",
+      "SpriteName": "Icon_PotionUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "81.png",
+      "SpriteName": "Icon_PotionUpMax_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "82.png",
+      "SpriteName": "Icon_RandomizeChildren_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "83.png",
+      "SpriteName": "Icon_RandomizeChildrenLocked_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 244,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "84.png",
+      "SpriteName": "Icon_RandomizeChildrenMax_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 279,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "85.png",
+      "SpriteName": "Icon_AssassinUp_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 297,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "86.png",
+      "SpriteName": "Icon_AssassinUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 300,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "87.png",
+      "SpriteName": "Icon_AssassinUpMax_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 300,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "88.png",
+      "SpriteName": "Icon_BarbarianUp_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 328,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "89.png",
+      "SpriteName": "Icon_BarbarianUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 328,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "90.png",
+      "SpriteName": "Icon_BarbarianUpMax_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 295,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "91.png",
+      "SpriteName": "Icon_KnightUp_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 269,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "92.png",
+      "SpriteName": "Icon_KnightUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 275,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "93.png",
+      "SpriteName": "Icon_KnightUpMax_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "94.png",
+      "SpriteName": "Icon_LichUnlock_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "95.png",
+      "SpriteName": "Icon_LichUnlockLocked_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "96.png",
+      "SpriteName": "Icon_LichUnlockMax_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "97.png",
+      "SpriteName": "Icon_LichUp_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "98.png",
+      "SpriteName": "Icon_LichUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "99.png",
+      "SpriteName": "Icon_LichUpMax_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 305,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "100.png",
+      "SpriteName": "Icon_NinjaUnlock_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 340,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "101.png",
+      "SpriteName": "Icon_NinjaUnlockLocked_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 358,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "102.png",
+      "SpriteName": "Icon_NinjaUnlockMax_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 361,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "103.png",
+      "SpriteName": "Icon_NinjaUp_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 361,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "104.png",
+      "SpriteName": "Icon_NinjaUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 389,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "105.png",
+      "SpriteName": "Icon_NinjaUpMax_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 389,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "106.png",
+      "SpriteName": "Icon_SpellswordUnlock_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 356,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "107.png",
+      "SpriteName": "Icon_SpellswordUnlockLocked_Sprite",
+      "Index": 0,
+      "PosX": 427,
+      "PosY": 330,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "108.png",
+      "SpriteName": "Icon_SpellswordUnlockMax_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 336,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "109.png",
+      "SpriteName": "Icon_SpellswordUp_Sprite",
+      "Index": 0,
+      "PosX": 549,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "110.png",
+      "SpriteName": "Icon_SpellswordUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 610,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "111.png",
+      "SpriteName": "Icon_SpellswordUpMax_Sprite",
+      "Index": 0,
+      "PosX": 671,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "112.png",
+      "SpriteName": "Icon_SpelunkerUnlock_Sprite",
+      "Index": 0,
+      "PosX": 732,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "113.png",
+      "SpriteName": "Icon_SpelunkerUnlockLocked_Sprite",
+      "Index": 0,
+      "PosX": 793,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "114.png",
+      "SpriteName": "Icon_SpelunkerUnlockMax_Sprite",
+      "Index": 0,
+      "PosX": 854,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "115.png",
+      "SpriteName": "Icon_SpelunkerUp_Sprite",
+      "Index": 0,
+      "PosX": 915,
+      "PosY": 366,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "116.png",
+      "SpriteName": "Icon_SpelunkerUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 401,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "117.png",
+      "SpriteName": "Icon_SpelunkerUpMax_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 419,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "118.png",
+      "SpriteName": "Icon_WizardUp_Sprite",
+      "Index": 0,
+      "PosX": 122,
+      "PosY": 422,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "119.png",
+      "SpriteName": "Icon_WizardUpLocked_Sprite",
+      "Index": 0,
+      "PosX": 183,
+      "PosY": 422,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "120.png",
+      "SpriteName": "Icon_WizardUpMax_Sprite",
+      "Index": 0,
+      "PosX": 244,
+      "PosY": 450,
+      "Width": 60,
+      "Height": 60
+    },
+    {
+      "FileName": "121.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 450,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "122.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 1,
+      "PosX": 366,
+      "PosY": 417,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "123.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 2,
+      "PosX": 427,
+      "PosY": 391,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "124.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 3,
+      "PosX": 488,
+      "PosY": 397,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "125.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 4,
+      "PosX": 549,
+      "PosY": 427,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "126.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 5,
+      "PosX": 610,
+      "PosY": 427,
+      "Width": 60,
+      "Height": 61
+    },
+    {
+      "FileName": "127.png",
+      "SpriteName": "SkillTreeFlag_Sprite",
+      "Index": 6,
+      "PosX": 671,
+      "PosY": 427,
+      "Width": 61,
+      "Height": 61
+    },
+    {
+      "FileName": "128.png",
+      "SpriteName": "TraitsCastleLeftmost_Sprite",
+      "Index": 0,
+      "PosX": 733,
+      "PosY": 427,
+      "Width": 35,
+      "Height": 108
+    },
+    {
+      "FileName": "129.png",
+      "SpriteName": "TraitsCastleTree1_Sprite",
+      "Index": 0,
+      "PosX": 769,
+      "PosY": 427,
+      "Width": 52,
+      "Height": 83
+    },
+    {
+      "FileName": "130.png",
+      "SpriteName": "TraitsCastleMidRoof_Sprite",
+      "Index": 0,
+      "PosX": 822,
+      "PosY": 427,
+      "Width": 124,
+      "Height": 36
+    },
+    {
+      "FileName": "131.png",
+      "SpriteName": "TraitsCastleTopRightRoof_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 483,
+      "Width": 153,
+      "Height": 37
+    },
+    {
+      "FileName": "132.png",
+      "SpriteName": "TraitsCastleRightRoof_Sprite",
+      "Index": 0,
+      "PosX": 154,
+      "PosY": 511,
+      "Width": 109,
+      "Height": 52
+    },
+    {
+      "FileName": "133.png",
+      "SpriteName": "TraitsCastleLeftRoof_Sprite",
+      "Index": 0,
+      "PosX": 264,
+      "PosY": 512,
+      "Width": 109,
+      "Height": 52
+    },
+    {
+      "FileName": "134.png",
+      "SpriteName": "TraitsCastleTopRightRoof_Sprite",
+      "Index": 1,
+      "PosX": 374,
+      "PosY": 479,
+      "Width": 161,
+      "Height": 37
+    },
+    {
+      "FileName": "135.png",
+      "SpriteName": "TraitsCastleTree2_Sprite",
+      "Index": 0,
+      "PosX": 536,
+      "PosY": 489,
+      "Width": 66,
+      "Height": 95
+    },
+    {
+      "FileName": "136.png",
+      "SpriteName": "IconHalo_Sprite",
+      "Index": 2,
+      "PosX": 603,
+      "PosY": 489,
+      "Width": 81,
+      "Height": 81
+    },
+    {
+      "FileName": "137.png",
+      "SpriteName": "TraitsCastleTopLeftWindows_Sprite",
+      "Index": 0,
+      "PosX": 685,
+      "PosY": 536,
+      "Width": 180,
+      "Height": 38
+    },
+    {
+      "FileName": "138.png",
+      "SpriteName": "IconHalo_Sprite",
+      "Index": 1,
+      "PosX": 866,
+      "PosY": 464,
+      "Width": 83,
+      "Height": 83
+    },
+    {
+      "FileName": "139.png",
+      "SpriteName": "IconHalo_Sprite",
+      "Index": 3,
+      "PosX": 0,
+      "PosY": 521,
+      "Width": 83,
+      "Height": 83
+    },
+    {
+      "FileName": "140.png",
+      "SpriteName": "IconHalo_Sprite",
+      "Index": 0,
+      "PosX": 84,
+      "PosY": 564,
+      "Width": 85,
+      "Height": 85
+    },
+    {
+      "FileName": "141.png",
+      "SpriteName": "TraitsCastleRoofTopLeft_Sprite",
+      "Index": 0,
+      "PosX": 170,
+      "PosY": 565,
+      "Width": 221,
+      "Height": 37
+    },
+    {
+      "FileName": "142.png",
+      "SpriteName": "TraitsCastleTree3_Sprite",
+      "Index": 0,
+      "PosX": 392,
+      "PosY": 517,
+      "Width": 74,
+      "Height": 112
+    },
+    {
+      "FileName": "143.png",
+      "SpriteName": "TraitsCastleRoad_Sprite",
+      "Index": 0,
+      "PosX": 467,
+      "PosY": 585,
+      "Width": 214,
+      "Height": 44
+    },
+    {
+      "FileName": "144.png",
+      "SpriteName": "TraitsCastleTopRightHigh_Sprite",
+      "Index": 0,
+      "PosX": 682,
+      "PosY": 575,
+      "Width": 165,
+      "Height": 70
+    },
+    {
+      "FileName": "145.png",
+      "SpriteName": "TraitsCastleTopRightHigh_Sprite",
+      "Index": 1,
+      "PosX": 848,
+      "PosY": 575,
+      "Width": 165,
+      "Height": 70
+    },
+    {
+      "FileName": "146.png",
+      "SpriteName": "TraitsCastleRight_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 650,
+      "Width": 103,
+      "Height": 123
+    },
+    {
+      "FileName": "147.png",
+      "SpriteName": "TraitsCastleLeft_Sprite",
+      "Index": 0,
+      "PosX": 104,
+      "PosY": 650,
+      "Width": 103,
+      "Height": 123
+    },
+    {
+      "FileName": "148.png",
+      "SpriteName": "TraitsCastleTopLow_Sprite",
+      "Index": 0,
+      "PosX": 208,
+      "PosY": 603,
+      "Width": 126,
+      "Height": 103
+    },
+    {
+      "FileName": "149.png",
+      "SpriteName": "TraitsBGMask_Sprite",
+      "Index": 0,
+      "PosX": 335,
+      "PosY": 646,
+      "Width": 388,
+      "Height": 35
+    },
+    {
+      "FileName": "150.png",
+      "SpriteName": "TraitsCastleTopLeftHigh_Sprite",
+      "Index": 0,
+      "PosX": 724,
+      "PosY": 646,
+      "Width": 232,
+      "Height": 70
+    },
+    {
+      "FileName": "151.png",
+      "SpriteName": "TraitsCastleTopLeftMid_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 774,
+      "Width": 232,
+      "Height": 88
+    },
+    {
+      "FileName": "152.png",
+      "SpriteName": "TraitsCastleTopLeftLow_Sprite",
+      "Index": 0,
+      "PosX": 233,
+      "PosY": 707,
+      "Width": 232,
+      "Height": 95
+    },
+    {
+      "FileName": "153.png",
+      "SpriteName": "TraitsCastleMid_Sprite",
+      "Index": 0,
+      "PosX": 466,
+      "PosY": 682,
+      "Width": 140,
+      "Height": 165
+    },
+    {
+      "FileName": "154.png",
+      "SpriteName": "TraitsCastleTopRightLow_Sprite",
+      "Index": 0,
+      "PosX": 607,
+      "PosY": 717,
+      "Width": 158,
+      "Height": 147
+    },
+    {
+      "FileName": "155.png",
+      "SpriteName": "ManorTitleText_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 863,
+      "Width": 430,
+      "Height": 88
+    }
+  ]
+}

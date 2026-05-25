@@ -1,0 +1,42 @@
+{
+  "AtlasWidth": 1024,
+  "AtlasHeight": 1024,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1024,
+      "Height": 1024
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "StartRoomMountains_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1020,
+      "Height": 226
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "TitleLargeCloud2_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 227,
+      "Width": 998,
+      "Height": 388
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "TitleLargeCloud1_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 616,
+      "Width": 1000,
+      "Height": 393
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "AtlasWidth": 1024,
+  "AtlasHeight": 512,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1024,
+      "Height": 512
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "MapPlayerIcon_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 6,
+      "Height": 6
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "MapPlayerIcon_Sprite",
+      "Index": 1,
+      "PosX": 7,
+      "PosY": 0,
+      "Width": 8,
+      "Height": 8
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "MapDoor_Sprite",
+      "Index": 0,
+      "PosX": 16,
+      "PosY": 0,
+      "Width": 7,
+      "Height": 10
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "MapPlayerIcon_Sprite",
+      "Index": 2,
+      "PosX": 24,
+      "PosY": 0,
+      "Width": 10,
+      "Height": 10
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "MapPlayerIcon_Sprite",
+      "Index": 3,
+      "PosX": 35,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 14
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "MPBar_Sprite",
+      "Index": 0,
+      "PosX": 50,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 12
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "MapTeleporterIcon_Sprite",
+      "Index": 0,
+      "PosX": 83,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "MapTeleporterIcon_Sprite",
+      "Index": 1,
+      "PosX": 104,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "MapTeleporterIcon_Sprite",
+      "Index": 3,
+      "PosX": 125,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "MapLockedChestIcon_Sprite",
+      "Index": 0,
+      "PosX": 146,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "MapLockedChestIcon_Sprite",
+      "Index": 1,
+      "PosX": 167,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "MapLockedChestIcon_Sprite",
+      "Index": 3,
+      "PosX": 188,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "MapFairyChestIcon_Sprite",
+      "Index": 0,
+      "PosX": 209,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "MapFairyChestIcon_Sprite",
+      "Index": 1,
+      "PosX": 230,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "MapFairyChestIcon_Sprite",
+      "Index": 3,
+      "PosX": 251,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "MapChestUnlocked_Sprite",
+      "Index": 0,
+      "PosX": 272,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "MapBossIcon_Sprite",
+      "Index": 0,
+      "PosX": 293,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "MapBossIcon_Sprite",
+      "Index": 1,
+      "PosX": 314,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "MapBossIcon_Sprite",
+      "Index": 3,
+      "PosX": 335,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "MapBonusIcon_Sprite",
+      "Index": 0,
+      "PosX": 356,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "MapBonusIcon_Sprite",
+      "Index": 1,
+      "PosX": 377,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "MapBonusIcon_Sprite",
+      "Index": 3,
+      "PosX": 398,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "MapTeleporterIcon_Sprite",
+      "Index": 2,
+      "PosX": 419,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 22
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "MapLockedChestIcon_Sprite",
+      "Index": 2,
+      "PosX": 442,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 22
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "MapFairyChestIcon_Sprite",
+      "Index": 2,
+      "PosX": 465,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 22
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "MapBossIcon_Sprite",
+      "Index": 2,
+      "PosX": 488,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 22
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "MapBonusIcon_Sprite",
+      "Index": 2,
+      "PosX": 511,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 22
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "PlayerHUDLvlText_Sprite",
+      "Index": 0,
+      "PosX": 534,
+      "PosY": 0,
+      "Width": 27,
+      "Height": 19
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "PlayerUICoin_Sprite",
+      "Index": 0,
+      "PosX": 562,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 26
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "HPBar_Sprite",
+      "Index": 0,
+      "PosX": 585,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 20
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "MPBarLeft_Sprite",
+      "Index": 0,
+      "PosX": 618,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 24
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "MPBarMid_Sprite",
+      "Index": 0,
+      "PosX": 651,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 24
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "MPBarRight_Sprite",
+      "Index": 0,
+      "PosX": 684,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 24
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "HPBarLeft_Sprite",
+      "Index": 0,
+      "PosX": 717,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 34
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "HPBarMid_Sprite",
+      "Index": 0,
+      "PosX": 750,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 34
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "HPBarRight_Sprite",
+      "Index": 0,
+      "PosX": 783,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 34
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "GamepadStartButton_Sprite",
+      "Index": 0,
+      "PosX": 816,
+      "PosY": 0,
+      "Width": 50,
+      "Height": 28
+    },
+    {
+      "FileName": "38.png",
+      "SpriteName": "GamepadBackButton_Sprite",
+      "Index": 0,
+      "PosX": 867,
+      "PosY": 0,
+      "Width": 50,
+      "Height": 28
+    },
+    {
+      "FileName": "39.png",
+      "SpriteName": "MapRoom1x1_Sprite",
+      "Index": 0,
+      "PosX": 918,
+      "PosY": 0,
+      "Width": 60,
+      "Height": 32
+    },
+    {
+      "FileName": "40.png",
+      "SpriteName": "EnemyHPBar_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 21,
+      "Width": 200,
+      "Height": 10
+    },
+    {
+      "FileName": "41.png",
+      "SpriteName": "MapRoom2x1_Sprite",
+      "Index": 0,
+      "PosX": 201,
+      "PosY": 21,
+      "Width": 120,
+      "Height": 32
+    },
+    {
+      "FileName": "42.png",
+      "SpriteName": "MapRoom1x2_Sprite",
+      "Index": 0,
+      "PosX": 322,
+      "PosY": 21,
+      "Width": 60,
+      "Height": 64
+    },
+    {
+      "FileName": "43.png",
+      "SpriteName": "GamepadRightStick_Sprite",
+      "Index": 0,
+      "PosX": 383,
+      "PosY": 23,
+      "Width": 64,
+      "Height": 62
+    },
+    {
+      "FileName": "44.png",
+      "SpriteName": "GamepadLeftStick_Sprite",
+      "Index": 0,
+      "PosX": 448,
+      "PosY": 23,
+      "Width": 64,
+      "Height": 62
+    },
+    {
+      "FileName": "45.png",
+      "SpriteName": "GamepadRightButton_Sprite",
+      "Index": 0,
+      "PosX": 513,
+      "PosY": 27,
+      "Width": 100,
+      "Height": 40
+    },
+    {
+      "FileName": "46.png",
+      "SpriteName": "GamepadLeftButton_Sprite",
+      "Index": 0,
+      "PosX": 614,
+      "PosY": 25,
+      "Width": 100,
+      "Height": 40
+    },
+    {
+      "FileName": "47.png",
+      "SpriteName": "GamepadYButton_Sprite",
+      "Index": 0,
+      "PosX": 715,
+      "PosY": 35,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "48.png",
+      "SpriteName": "GamepadXButton_Sprite",
+      "Index": 0,
+      "PosX": 780,
+      "PosY": 35,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "49.png",
+      "SpriteName": "GamepadUpArrow_Sprite",
+      "Index": 0,
+      "PosX": 845,
+      "PosY": 29,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "50.png",
+      "SpriteName": "GamepadRightArrow_Sprite",
+      "Index": 0,
+      "PosX": 910,
+      "PosY": 33,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "51.png",
+      "SpriteName": "GamepadLeftArrow_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 32,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "52.png",
+      "SpriteName": "GamepadDownArrow_Sprite",
+      "Index": 0,
+      "PosX": 65,
+      "PosY": 32,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "53.png",
+      "SpriteName": "GamepadBButton_Sprite",
+      "Index": 0,
+      "PosX": 130,
+      "PosY": 32,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "54.png",
+      "SpriteName": "GamepadAButton_Sprite",
+      "Index": 0,
+      "PosX": 195,
+      "PosY": 54,
+      "Width": 64,
+      "Height": 64
+    },
+    {
+      "FileName": "55.png",
+      "SpriteName": "MapRoom3x1_Sprite",
+      "Index": 0,
+      "PosX": 260,
+      "PosY": 86,
+      "Width": 180,
+      "Height": 32
+    },
+    {
+      "FileName": "56.png",
+      "SpriteName": "MapRoom1x3_Sprite",
+      "Index": 0,
+      "PosX": 441,
+      "PosY": 86,
+      "Width": 60,
+      "Height": 96
+    },
+    {
+      "FileName": "57.png",
+      "SpriteName": "GamepadLeftTrigger_Sprite",
+      "Index": 0,
+      "PosX": 502,
+      "PosY": 86,
+      "Width": 66,
+      "Height": 107
+    },
+    {
+      "FileName": "58.png",
+      "SpriteName": "GamepadRightTrigger_Sprite",
+      "Index": 0,
+      "PosX": 569,
+      "PosY": 68,
+      "Width": 66,
+      "Height": 108
+    },
+    {
+      "FileName": "59.png",
+      "SpriteName": "EnemyHUD_Sprite",
+      "Index": 0,
+      "PosX": 636,
+      "PosY": 100,
+      "Width": 216,
+      "Height": 35
+    },
+    {
+      "FileName": "60.png",
+      "SpriteName": "MapRoom2x2_Sprite",
+      "Index": 0,
+      "PosX": 853,
+      "PosY": 98,
+      "Width": 120,
+      "Height": 64
+    },
+    {
+      "FileName": "61.png",
+      "SpriteName": "MapRoom1x4_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 97,
+      "Width": 60,
+      "Height": 128
+    },
+    {
+      "FileName": "62.png",
+      "SpriteName": "MouseLeftButton_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 97,
+      "Width": 72,
+      "Height": 108
+    },
+    {
+      "FileName": "63.png",
+      "SpriteName": "MouseRightButton_Sprite",
+      "Index": 0,
+      "PosX": 134,
+      "PosY": 119,
+      "Width": 72,
+      "Height": 108
+    },
+    {
+      "FileName": "64.png",
+      "SpriteName": "MouseMiddleButton_Sprite",
+      "Index": 0,
+      "PosX": 207,
+      "PosY": 119,
+      "Width": 72,
+      "Height": 108
+    },
+    {
+      "FileName": "65.png",
+      "SpriteName": "KeyboardButton_Sprite",
+      "Index": 0,
+      "PosX": 280,
+      "PosY": 119,
+      "Width": 94,
+      "Height": 88
+    },
+    {
+      "FileName": "66.png",
+      "SpriteName": "KeyboardArrowDown_Sprite",
+      "Index": 0,
+      "PosX": 375,
+      "PosY": 183,
+      "Width": 94,
+      "Height": 88
+    },
+    {
+      "FileName": "67.png",
+      "SpriteName": "KeyboardArrowLeft_Sprite",
+      "Index": 0,
+      "PosX": 470,
+      "PosY": 194,
+      "Width": 94,
+      "Height": 88
+    },
+    {
+      "FileName": "68.png",
+      "SpriteName": "KeyboardArrowRight_Sprite",
+      "Index": 0,
+      "PosX": 565,
+      "PosY": 194,
+      "Width": 94,
+      "Height": 88
+    },
+    {
+      "FileName": "69.png",
+      "SpriteName": "KeyboardArrowUp_Sprite",
+      "Index": 0,
+      "PosX": 660,
+      "PosY": 136,
+      "Width": 94,
+      "Height": 88
+    },
+    {
+      "FileName": "70.png",
+      "SpriteName": "MapRoom3x2_Sprite",
+      "Index": 0,
+      "PosX": 755,
+      "PosY": 163,
+      "Width": 180,
+      "Height": 64
+    },
+    {
+      "FileName": "71.png",
+      "SpriteName": "MapRoom2x3_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 226,
+      "Width": 120,
+      "Height": 96
+    },
+    {
+      "FileName": "72.png",
+      "SpriteName": "KeyboardButtonLong_Sprite",
+      "Index": 0,
+      "PosX": 121,
+      "PosY": 228,
+      "Width": 154,
+      "Height": 88
+    },
+    {
+      "FileName": "73.png",
+      "SpriteName": "MapMask_Sprite",
+      "Index": 0,
+      "PosX": 276,
+      "PosY": 283,
+      "Width": 200,
+      "Height": 100
+    },
+    {
+      "FileName": "74.png",
+      "SpriteName": "KeyboardSpacebar_Sprite",
+      "Index": 0,
+      "PosX": 477,
+      "PosY": 283,
+      "Width": 284,
+      "Height": 88
+    },
+    {
+      "FileName": "75.png",
+      "SpriteName": "MapRoom4x4_Sprite",
+      "Index": 0,
+      "PosX": 762,
+      "PosY": 228,
+      "Width": 240,
+      "Height": 128
+    },
+    {
+      "FileName": "76.png",
+      "SpriteName": "TeleporterTitleText_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 384,
+      "Width": 478,
+      "Height": 88
+    }
+  ]
+}

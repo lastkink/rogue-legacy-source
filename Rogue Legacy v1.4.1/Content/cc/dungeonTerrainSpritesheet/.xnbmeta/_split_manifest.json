@@ -1,0 +1,483 @@
+{
+  "AtlasWidth": 512,
+  "AtlasHeight": 512,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 512,
+      "Height": 512
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "DungeonBucket2Piece3_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 17,
+      "Height": 6
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "DungeonBucket2Piece1_Sprite",
+      "Index": 1,
+      "PosX": 18,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 10
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "DungeonBucket2Piece2_Sprite",
+      "Index": 0,
+      "PosX": 31,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 11
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "DungeonTable1Piece1_Sprite",
+      "Index": 1,
+      "PosX": 43,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 11
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "DungeonTable2Piece1_Sprite",
+      "Index": 1,
+      "PosX": 58,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 11
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "DungeonTable2Piece2_Sprite",
+      "Index": 0,
+      "PosX": 73,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 11
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "DungeonBucket1Piece1_Sprite",
+      "Index": 1,
+      "PosX": 88,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 12
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "DungeonTorch2Piece3_Sprite",
+      "Index": 0,
+      "PosX": 103,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 12
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "DungeonTorch2Piece2_Sprite",
+      "Index": 0,
+      "PosX": 118,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 16
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "DungeonBucket1Piece2_Sprite",
+      "Index": 0,
+      "PosX": 131,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 14
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "DungeonTorch1Piece2_Sprite",
+      "Index": 0,
+      "PosX": 146,
+      "PosY": 0,
+      "Width": 11,
+      "Height": 18
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "DungeonTable1Piece3_Sprite",
+      "Index": 0,
+      "PosX": 158,
+      "PosY": 0,
+      "Width": 30,
+      "Height": 8
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "DungeonHangingCell2_Sprite",
+      "Index": 1,
+      "PosX": 189,
+      "PosY": 0,
+      "Width": 6,
+      "Height": 42
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "DungeonHangingCell2Piece5_Sprite",
+      "Index": 0,
+      "PosX": 196,
+      "PosY": 0,
+      "Width": 6,
+      "Height": 42
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "DungeonHangingCell_Sprite",
+      "Index": 1,
+      "PosX": 203,
+      "PosY": 0,
+      "Width": 6,
+      "Height": 43
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "DungeonTorch1Piece3_Sprite",
+      "Index": 1,
+      "PosX": 210,
+      "PosY": 0,
+      "Width": 13,
+      "Height": 22
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "DungeonBucket1Piece1_Sprite",
+      "Index": 0,
+      "PosX": 224,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 18
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "DungeonTorch1Piece1_Sprite",
+      "Index": 0,
+      "PosX": 241,
+      "PosY": 0,
+      "Width": 19,
+      "Height": 17
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "DungeonBucket2Piece1_Sprite",
+      "Index": 0,
+      "PosX": 261,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 16
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "DungeonTable2Piece3_Sprite",
+      "Index": 0,
+      "PosX": 283,
+      "PosY": 0,
+      "Width": 48,
+      "Height": 8
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "DungeonChain1Piece1_Sprite",
+      "Index": 0,
+      "PosX": 332,
+      "PosY": 0,
+      "Width": 6,
+      "Height": 66
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "DungeonTorch2Piece1_Sprite",
+      "Index": 1,
+      "PosX": 339,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 19
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "DungeonTable1Piece2_Sprite",
+      "Index": 0,
+      "PosX": 361,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 19
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "DungeonCornerL_Sprite",
+      "Index": 0,
+      "PosX": 384,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 21
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "DungeonCorner_Sprite",
+      "Index": 0,
+      "PosX": 406,
+      "PosY": 0,
+      "Width": 21,
+      "Height": 28
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "DungeonCagePiece3_Sprite",
+      "Index": 0,
+      "PosX": 428,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 25
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "DungeonCage2Piece3_Sprite",
+      "Index": 0,
+      "PosX": 460,
+      "PosY": 0,
+      "Width": 31,
+      "Height": 25
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "DungeonTorch2Piece1_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 11,
+      "Width": 21,
+      "Height": 39
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "DungeonTorch1Piece3_Sprite",
+      "Index": 0,
+      "PosX": 22,
+      "PosY": 12,
+      "Width": 21,
+      "Height": 39
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "DungeonChain2Piece1_Sprite",
+      "Index": 0,
+      "PosX": 44,
+      "PosY": 12,
+      "Width": 16,
+      "Height": 52
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "DungeonSewerGrate1_Sprite",
+      "Index": 0,
+      "PosX": 61,
+      "PosY": 13,
+      "Width": 37,
+      "Height": 24
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "DungeonSewerGrate2_Sprite",
+      "Index": 0,
+      "PosX": 99,
+      "PosY": 17,
+      "Width": 37,
+      "Height": 24
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "DungeonCagePiece1_Sprite",
+      "Index": 0,
+      "PosX": 137,
+      "PosY": 19,
+      "Width": 38,
+      "Height": 24
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "DungeonCage2Piece1_Sprite",
+      "Index": 0,
+      "PosX": 176,
+      "PosY": 44,
+      "Width": 38,
+      "Height": 24
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "DungeonTable2Piece1_Sprite",
+      "Index": 0,
+      "PosX": 215,
+      "PosY": 23,
+      "Width": 48,
+      "Height": 19
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "DungeonTable1Piece1_Sprite",
+      "Index": 0,
+      "PosX": 264,
+      "PosY": 17,
+      "Width": 49,
+      "Height": 19
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "DungeonCagePiece2_Sprite",
+      "Index": 0,
+      "PosX": 314,
+      "PosY": 67,
+      "Width": 25,
+      "Height": 46
+    },
+    {
+      "FileName": "38.png",
+      "SpriteName": "DungeonCage2Piece2_Sprite",
+      "Index": 0,
+      "PosX": 340,
+      "PosY": 20,
+      "Width": 25,
+      "Height": 46
+    },
+    {
+      "FileName": "39.png",
+      "SpriteName": "DungeonMaiden1_Sprite",
+      "Index": 0,
+      "PosX": 366,
+      "PosY": 22,
+      "Width": 32,
+      "Height": 55
+    },
+    {
+      "FileName": "40.png",
+      "SpriteName": "DungeonMaiden2_Sprite",
+      "Index": 0,
+      "PosX": 399,
+      "PosY": 29,
+      "Width": 46,
+      "Height": 55
+    },
+    {
+      "FileName": "41.png",
+      "SpriteName": "DungeonMaiden3_Sprite",
+      "Index": 0,
+      "PosX": 446,
+      "PosY": 26,
+      "Width": 46,
+      "Height": 55
+    },
+    {
+      "FileName": "42.png",
+      "SpriteName": "DungeonBorder_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 65,
+      "Width": 126,
+      "Height": 30
+    },
+    {
+      "FileName": "43.png",
+      "SpriteName": "DungeonHangingCell2_Sprite",
+      "Index": 0,
+      "PosX": 127,
+      "PosY": 44,
+      "Width": 47,
+      "Height": 88
+    },
+    {
+      "FileName": "44.png",
+      "SpriteName": "DungeonPrison1_Sprite",
+      "Index": 0,
+      "PosX": 175,
+      "PosY": 69,
+      "Width": 69,
+      "Height": 68
+    },
+    {
+      "FileName": "45.png",
+      "SpriteName": "DungeonPrison2_Sprite",
+      "Index": 0,
+      "PosX": 245,
+      "PosY": 114,
+      "Width": 69,
+      "Height": 68
+    },
+    {
+      "FileName": "46.png",
+      "SpriteName": "DungeonPrison3_Sprite",
+      "Index": 0,
+      "PosX": 315,
+      "PosY": 114,
+      "Width": 69,
+      "Height": 68
+    },
+    {
+      "FileName": "47.png",
+      "SpriteName": "DungeonHangingCell_Sprite",
+      "Index": 0,
+      "PosX": 385,
+      "PosY": 85,
+      "Width": 46,
+      "Height": 112
+    },
+    {
+      "FileName": "48.png",
+      "SpriteName": "DungeonDoor_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 96,
+      "Width": 100,
+      "Height": 96
+    },
+    {
+      "FileName": "49.png",
+      "SpriteName": "DungeonDoorOpen_Sprite",
+      "Index": 0,
+      "PosX": 101,
+      "PosY": 138,
+      "Width": 100,
+      "Height": 96
+    },
+    {
+      "FileName": "50.png",
+      "SpriteName": "DungeonBG1_Sprite",
+      "Index": 0,
+      "PosX": 202,
+      "PosY": 183,
+      "Width": 126,
+      "Height": 126
+    },
+    {
+      "FileName": "51.png",
+      "SpriteName": "DungeonFG1_Sprite",
+      "Index": 0,
+      "PosX": 329,
+      "PosY": 198,
+      "Width": 127,
+      "Height": 127
+    },
+    {
+      "FileName": "52.png",
+      "SpriteName": "TextSmoke_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 326,
+      "Width": 500,
+      "Height": 175
+    }
+  ]
+}

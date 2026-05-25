@@ -1,0 +1,1050 @@
+{
+  "AtlasWidth": 1024,
+  "AtlasHeight": 1024,
+  "Entries": [
+    {
+      "FileName": ".xnbmeta\\__base.png",
+      "SpriteName": "__base",
+      "Index": -1,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1024,
+      "Height": 1024
+    },
+    {
+      "FileName": "1.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 7,
+      "PosX": 0,
+      "PosY": 0,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "FileName": "2.png",
+      "SpriteName": "SpellDagger_Sprite",
+      "Index": 0,
+      "PosX": 2,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 4
+    },
+    {
+      "FileName": "3.png",
+      "SpriteName": "CrowFeather_Sprite",
+      "Index": 0,
+      "PosX": 23,
+      "PosY": 0,
+      "Width": 9,
+      "Height": 11
+    },
+    {
+      "FileName": "4.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 0,
+      "PosX": 33,
+      "PosY": 0,
+      "Width": 10,
+      "Height": 15
+    },
+    {
+      "FileName": "5.png",
+      "SpriteName": "SpellDisplacer_Sprite",
+      "Index": 0,
+      "PosX": 44,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 11
+    },
+    {
+      "FileName": "6.png",
+      "SpriteName": "SpellDisplacer_Sprite",
+      "Index": 1,
+      "PosX": 65,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 11
+    },
+    {
+      "FileName": "7.png",
+      "SpriteName": "SpellDisplacer_Sprite",
+      "Index": 2,
+      "PosX": 86,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 11
+    },
+    {
+      "FileName": "8.png",
+      "SpriteName": "SpellDisplacer_Sprite",
+      "Index": 3,
+      "PosX": 107,
+      "PosY": 0,
+      "Width": 19,
+      "Height": 12
+    },
+    {
+      "FileName": "9.png",
+      "SpriteName": "StartingRoomChain_Sprite",
+      "Index": 0,
+      "PosX": 127,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 16
+    },
+    {
+      "FileName": "10.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 1,
+      "PosX": 144,
+      "PosY": 0,
+      "Width": 12,
+      "Height": 22
+    },
+    {
+      "FileName": "11.png",
+      "SpriteName": "instance52",
+      "Index": 8,
+      "PosX": 157,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 18
+    },
+    {
+      "FileName": "12.png",
+      "SpriteName": "instance52",
+      "Index": 9,
+      "PosX": 174,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 19
+    },
+    {
+      "FileName": "13.png",
+      "SpriteName": "SpellDamageShield_Sprite",
+      "Index": 3,
+      "PosX": 191,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 21
+    },
+    {
+      "FileName": "14.png",
+      "SpriteName": "instance52",
+      "Index": 0,
+      "PosX": 207,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "15.png",
+      "SpriteName": "instance52",
+      "Index": 1,
+      "PosX": 224,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "16.png",
+      "SpriteName": "instance52",
+      "Index": 2,
+      "PosX": 241,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "17.png",
+      "SpriteName": "instance52",
+      "Index": 3,
+      "PosX": 258,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "18.png",
+      "SpriteName": "instance52",
+      "Index": 4,
+      "PosX": 275,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "19.png",
+      "SpriteName": "instance52",
+      "Index": 5,
+      "PosX": 292,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "20.png",
+      "SpriteName": "instance52",
+      "Index": 6,
+      "PosX": 309,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "21.png",
+      "SpriteName": "instance52",
+      "Index": 7,
+      "PosX": 326,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 20
+    },
+    {
+      "FileName": "22.png",
+      "SpriteName": "SpellDamageShield_Sprite",
+      "Index": 0,
+      "PosX": 343,
+      "PosY": 0,
+      "Width": 15,
+      "Height": 22
+    },
+    {
+      "FileName": "23.png",
+      "SpriteName": "SpellDamageShield_Sprite",
+      "Index": 1,
+      "PosX": 359,
+      "PosY": 0,
+      "Width": 17,
+      "Height": 21
+    },
+    {
+      "FileName": "24.png",
+      "SpriteName": "SpellDamageShield_Sprite",
+      "Index": 2,
+      "PosX": 377,
+      "PosY": 0,
+      "Width": 17,
+      "Height": 21
+    },
+    {
+      "FileName": "25.png",
+      "SpriteName": "SpellBounce_Sprite",
+      "Index": 0,
+      "PosX": 395,
+      "PosY": 0,
+      "Width": 19,
+      "Height": 19
+    },
+    {
+      "FileName": "26.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 0,
+      "PosX": 415,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 21
+    },
+    {
+      "FileName": "27.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 2,
+      "PosX": 434,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 28
+    },
+    {
+      "FileName": "28.png",
+      "SpriteName": "SpellBoomerang_Sprite",
+      "Index": 0,
+      "PosX": 449,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "29.png",
+      "SpriteName": "SpellShout_Sprite",
+      "Index": 0,
+      "PosX": 470,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 20
+    },
+    {
+      "FileName": "30.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 3,
+      "PosX": 491,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 30
+    },
+    {
+      "FileName": "31.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 4,
+      "PosX": 506,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 30
+    },
+    {
+      "FileName": "32.png",
+      "SpriteName": "SpellAxe_Sprite",
+      "Index": 0,
+      "PosX": 521,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 20
+    },
+    {
+      "FileName": "33.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 1,
+      "PosX": 544,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 22
+    },
+    {
+      "FileName": "34.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 5,
+      "PosX": 565,
+      "PosY": 0,
+      "Width": 14,
+      "Height": 32
+    },
+    {
+      "FileName": "35.png",
+      "SpriteName": "SpellTimeBomb_Sprite",
+      "Index": 1,
+      "PosX": 580,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 25
+    },
+    {
+      "FileName": "36.png",
+      "SpriteName": "SpellTimeBomb_Sprite",
+      "Index": 0,
+      "PosX": 599,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 26
+    },
+    {
+      "FileName": "37.png",
+      "SpriteName": "SpellTimeBomb_Sprite",
+      "Index": 2,
+      "PosX": 618,
+      "PosY": 0,
+      "Width": 18,
+      "Height": 26
+    },
+    {
+      "FileName": "38.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 2,
+      "PosX": 637,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 23
+    },
+    {
+      "FileName": "39.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 6,
+      "PosX": 660,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 32
+    },
+    {
+      "FileName": "40.png",
+      "SpriteName": "SpellPortal_Sprite",
+      "Index": 7,
+      "PosX": 677,
+      "PosY": 0,
+      "Width": 16,
+      "Height": 32
+    },
+    {
+      "FileName": "41.png",
+      "SpriteName": "SpellDualBlades_Sprite",
+      "Index": 0,
+      "PosX": 694,
+      "PosY": 0,
+      "Width": 27,
+      "Height": 19
+    },
+    {
+      "FileName": "42.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 3,
+      "PosX": 722,
+      "PosY": 0,
+      "Width": 24,
+      "Height": 25
+    },
+    {
+      "FileName": "43.png",
+      "SpriteName": "DonationBox_Sprite",
+      "Index": 0,
+      "PosX": 747,
+      "PosY": 0,
+      "Width": 20,
+      "Height": 30
+    },
+    {
+      "FileName": "44.png",
+      "SpriteName": "SpellNuke_Sprite",
+      "Index": 2,
+      "PosX": 768,
+      "PosY": 0,
+      "Width": 26,
+      "Height": 24
+    },
+    {
+      "FileName": "45.png",
+      "SpriteName": "SpellNuke_Sprite",
+      "Index": 3,
+      "PosX": 795,
+      "PosY": 0,
+      "Width": 27,
+      "Height": 24
+    },
+    {
+      "FileName": "46.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 4,
+      "PosX": 823,
+      "PosY": 0,
+      "Width": 26,
+      "Height": 27
+    },
+    {
+      "FileName": "47.png",
+      "SpriteName": "DamageShieldIcon_Sprite",
+      "Index": 0,
+      "PosX": 850,
+      "PosY": 0,
+      "Width": 22,
+      "Height": 32
+    },
+    {
+      "FileName": "48.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 5,
+      "PosX": 873,
+      "PosY": 0,
+      "Width": 28,
+      "Height": 29
+    },
+    {
+      "FileName": "49.png",
+      "SpriteName": "NukeIcon_Sprite",
+      "Index": 0,
+      "PosX": 902,
+      "PosY": 0,
+      "Width": 26,
+      "Height": 32
+    },
+    {
+      "FileName": "50.png",
+      "SpriteName": "DragonFireIcon_Sprite",
+      "Index": 0,
+      "PosX": 929,
+      "PosY": 0,
+      "Width": 32,
+      "Height": 26
+    },
+    {
+      "FileName": "51.png",
+      "SpriteName": "DaggerIcon_Sprite",
+      "Index": 0,
+      "PosX": 962,
+      "PosY": 0,
+      "Width": 38,
+      "Height": 22
+    },
+    {
+      "FileName": "52.png",
+      "SpriteName": "DisplacerIcon_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 16,
+      "Width": 40,
+      "Height": 22
+    },
+    {
+      "FileName": "53.png",
+      "SpriteName": "SpellNuke_Sprite",
+      "Index": 0,
+      "PosX": 41,
+      "PosY": 16,
+      "Width": 28,
+      "Height": 32
+    },
+    {
+      "FileName": "54.png",
+      "SpriteName": "SpellTimeBombExplosion_Sprite",
+      "Index": 6,
+      "PosX": 70,
+      "PosY": 12,
+      "Width": 30,
+      "Height": 31
+    },
+    {
+      "FileName": "55.png",
+      "SpriteName": "SpellNuke_Sprite",
+      "Index": 1,
+      "PosX": 101,
+      "PosY": 17,
+      "Width": 28,
+      "Height": 34
+    },
+    {
+      "FileName": "56.png",
+      "SpriteName": "TranslocatorIcon_Sprite",
+      "Index": 0,
+      "PosX": 130,
+      "PosY": 23,
+      "Width": 28,
+      "Height": 34
+    },
+    {
+      "FileName": "57.png",
+      "SpriteName": "DualBladesIcon_Sprite",
+      "Index": 0,
+      "PosX": 159,
+      "PosY": 22,
+      "Width": 38,
+      "Height": 26
+    },
+    {
+      "FileName": "58.png",
+      "SpriteName": "TimeBombIcon_Sprite",
+      "Index": 0,
+      "PosX": 198,
+      "PosY": 22,
+      "Width": 26,
+      "Height": 38
+    },
+    {
+      "FileName": "59.png",
+      "SpriteName": "RapidDaggerIcon_Sprite",
+      "Index": 0,
+      "PosX": 225,
+      "PosY": 21,
+      "Width": 38,
+      "Height": 26
+    },
+    {
+      "FileName": "60.png",
+      "SpriteName": "TimeStopIcon_Sprite",
+      "Index": 0,
+      "PosX": 264,
+      "PosY": 21,
+      "Width": 30,
+      "Height": 38
+    },
+    {
+      "FileName": "61.png",
+      "SpriteName": "AxeIcon_Sprite",
+      "Index": 0,
+      "PosX": 295,
+      "PosY": 21,
+      "Width": 38,
+      "Height": 34
+    },
+    {
+      "FileName": "62.png",
+      "SpriteName": "BoomerangIcon_Sprite",
+      "Index": 0,
+      "PosX": 334,
+      "PosY": 23,
+      "Width": 36,
+      "Height": 36
+    },
+    {
+      "FileName": "63.png",
+      "SpriteName": "CloseIcon_Sprite",
+      "Index": 0,
+      "PosX": 371,
+      "PosY": 22,
+      "Width": 37,
+      "Height": 36
+    },
+    {
+      "FileName": "64.png",
+      "SpriteName": "BounceIcon_Sprite",
+      "Index": 0,
+      "PosX": 409,
+      "PosY": 29,
+      "Width": 38,
+      "Height": 38
+    },
+    {
+      "FileName": "65.png",
+      "SpriteName": "StartRoomGrass2_Sprite",
+      "Index": 0,
+      "PosX": 448,
+      "PosY": 29,
+      "Width": 39,
+      "Height": 44
+    },
+    {
+      "FileName": "66.png",
+      "SpriteName": "StartRoomGrass2Dark_Sprite",
+      "Index": 0,
+      "PosX": 488,
+      "PosY": 31,
+      "Width": 39,
+      "Height": 44
+    },
+    {
+      "FileName": "67.png",
+      "SpriteName": "StartRoomGrass3_Sprite",
+      "Index": 0,
+      "PosX": 528,
+      "PosY": 33,
+      "Width": 44,
+      "Height": 41
+    },
+    {
+      "FileName": "68.png",
+      "SpriteName": "StartRoomGrass3Dark_Sprite",
+      "Index": 0,
+      "PosX": 573,
+      "PosY": 33,
+      "Width": 44,
+      "Height": 41
+    },
+    {
+      "FileName": "69.png",
+      "SpriteName": "StartRoomGrass1_Sprite",
+      "Index": 0,
+      "PosX": 618,
+      "PosY": 33,
+      "Width": 42,
+      "Height": 46
+    },
+    {
+      "FileName": "70.png",
+      "SpriteName": "StartRoomGrass1Dark_Sprite",
+      "Index": 0,
+      "PosX": 661,
+      "PosY": 33,
+      "Width": 42,
+      "Height": 46
+    },
+    {
+      "FileName": "71.png",
+      "SpriteName": "CreditsGrass_Sprite",
+      "Index": 0,
+      "PosX": 704,
+      "PosY": 26,
+      "Width": 42,
+      "Height": 46
+    },
+    {
+      "FileName": "72.png",
+      "SpriteName": "SpellClose_Sprite",
+      "Index": 0,
+      "PosX": 747,
+      "PosY": 31,
+      "Width": 22,
+      "Height": 104
+    },
+    {
+      "FileName": "73.png",
+      "SpriteName": "StartingRoomBridge_Sprite",
+      "Index": 0,
+      "PosX": 770,
+      "PosY": 33,
+      "Width": 193,
+      "Height": 14
+    },
+    {
+      "FileName": "74.png",
+      "SpriteName": "StartingRoomFloorEnd_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 49,
+      "Width": 72,
+      "Height": 45
+    },
+    {
+      "FileName": "75.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 18,
+      "PosX": 73,
+      "PosY": 58,
+      "Width": 90,
+      "Height": 41
+    },
+    {
+      "FileName": "76.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 19,
+      "PosX": 164,
+      "PosY": 61,
+      "Width": 90,
+      "Height": 41
+    },
+    {
+      "FileName": "77.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 17,
+      "PosX": 255,
+      "PosY": 60,
+      "Width": 90,
+      "Height": 42
+    },
+    {
+      "FileName": "78.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 16,
+      "PosX": 346,
+      "PosY": 68,
+      "Width": 90,
+      "Height": 49
+    },
+    {
+      "FileName": "79.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 15,
+      "PosX": 437,
+      "PosY": 76,
+      "Width": 90,
+      "Height": 53
+    },
+    {
+      "FileName": "80.png",
+      "SpriteName": "ManorSign_Sprite",
+      "Index": 0,
+      "PosX": 528,
+      "PosY": 75,
+      "Width": 82,
+      "Height": 60
+    },
+    {
+      "FileName": "81.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 14,
+      "PosX": 611,
+      "PosY": 80,
+      "Width": 90,
+      "Height": 60
+    },
+    {
+      "FileName": "82.png",
+      "SpriteName": "StartingRoomFloor_Sprite",
+      "Index": 0,
+      "PosX": 702,
+      "PosY": 136,
+      "Width": 128,
+      "Height": 45
+    },
+    {
+      "FileName": "83.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 13,
+      "PosX": 831,
+      "PosY": 48,
+      "Width": 90,
+      "Height": 70
+    },
+    {
+      "FileName": "84.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 12,
+      "PosX": 922,
+      "PosY": 48,
+      "Width": 90,
+      "Height": 73
+    },
+    {
+      "FileName": "85.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 11,
+      "PosX": 0,
+      "PosY": 100,
+      "Width": 90,
+      "Height": 76
+    },
+    {
+      "FileName": "86.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 0,
+      "PosX": 91,
+      "PosY": 103,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "87.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 1,
+      "PosX": 285,
+      "PosY": 130,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "88.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 2,
+      "PosX": 479,
+      "PosY": 141,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "89.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 3,
+      "PosX": 673,
+      "PosY": 182,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "90.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 4,
+      "PosX": 0,
+      "PosY": 177,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "91.png",
+      "SpriteName": "StartingRoomWater_Sprite",
+      "Index": 5,
+      "PosX": 194,
+      "PosY": 168,
+      "Width": 193,
+      "Height": 37
+    },
+    {
+      "FileName": "92.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 10,
+      "PosX": 388,
+      "PosY": 168,
+      "Width": 90,
+      "Height": 81
+    },
+    {
+      "FileName": "93.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 9,
+      "PosX": 479,
+      "PosY": 179,
+      "Width": 90,
+      "Height": 84
+    },
+    {
+      "FileName": "94.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 8,
+      "PosX": 570,
+      "PosY": 179,
+      "Width": 90,
+      "Height": 90
+    },
+    {
+      "FileName": "95.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 7,
+      "PosX": 661,
+      "PosY": 220,
+      "Width": 90,
+      "Height": 93
+    },
+    {
+      "FileName": "96.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 6,
+      "PosX": 752,
+      "PosY": 220,
+      "Width": 90,
+      "Height": 96
+    },
+    {
+      "FileName": "97.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 5,
+      "PosX": 843,
+      "PosY": 220,
+      "Width": 90,
+      "Height": 99
+    },
+    {
+      "FileName": "98.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 4,
+      "PosX": 0,
+      "PosY": 215,
+      "Width": 90,
+      "Height": 101
+    },
+    {
+      "FileName": "99.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 3,
+      "PosX": 91,
+      "PosY": 215,
+      "Width": 90,
+      "Height": 104
+    },
+    {
+      "FileName": "100.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 2,
+      "PosX": 182,
+      "PosY": 215,
+      "Width": 90,
+      "Height": 107
+    },
+    {
+      "FileName": "101.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 1,
+      "PosX": 273,
+      "PosY": 206,
+      "Width": 90,
+      "Height": 109
+    },
+    {
+      "FileName": "102.png",
+      "SpriteName": "ArchitectGear_Sprite",
+      "Index": 0,
+      "PosX": 364,
+      "PosY": 250,
+      "Width": 90,
+      "Height": 110
+    },
+    {
+      "FileName": "103.png",
+      "SpriteName": "StartRoomBlacksmithBoard_Sprite",
+      "Index": 0,
+      "PosX": 455,
+      "PosY": 270,
+      "Width": 148,
+      "Height": 116
+    },
+    {
+      "FileName": "104.png",
+      "SpriteName": "StartingRoomRockTop_Sprite",
+      "Index": 0,
+      "PosX": 604,
+      "PosY": 314,
+      "Width": 120,
+      "Height": 164
+    },
+    {
+      "FileName": "105.png",
+      "SpriteName": "StartingRoomRockBottom_Sprite",
+      "Index": 0,
+      "PosX": 725,
+      "PosY": 320,
+      "Width": 120,
+      "Height": 164
+    },
+    {
+      "FileName": "106.png",
+      "SpriteName": "StartingRoomRockSlope_Sprite",
+      "Index": 0,
+      "PosX": 846,
+      "PosY": 320,
+      "Width": 148,
+      "Height": 164
+    },
+    {
+      "FileName": "107.png",
+      "SpriteName": "StartRoomTree3_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 320,
+      "Width": 130,
+      "Height": 210
+    },
+    {
+      "FileName": "108.png",
+      "SpriteName": "StartRoomTree3Dark_Sprite",
+      "Index": 0,
+      "PosX": 131,
+      "PosY": 323,
+      "Width": 130,
+      "Height": 210
+    },
+    {
+      "FileName": "109.png",
+      "SpriteName": "StartRoomGypsyTent_Sprite",
+      "Index": 0,
+      "PosX": 262,
+      "PosY": 387,
+      "Width": 218,
+      "Height": 136
+    },
+    {
+      "FileName": "110.png",
+      "SpriteName": "StartRoomTree1_Sprite",
+      "Index": 0,
+      "PosX": 481,
+      "PosY": 479,
+      "Width": 139,
+      "Height": 220
+    },
+    {
+      "FileName": "111.png",
+      "SpriteName": "StartRoomTree2_Sprite",
+      "Index": 0,
+      "PosX": 621,
+      "PosY": 485,
+      "Width": 146,
+      "Height": 240
+    },
+    {
+      "FileName": "112.png",
+      "SpriteName": "StartRoomTree1Dark_Sprite",
+      "Index": 0,
+      "PosX": 768,
+      "PosY": 485,
+      "Width": 146,
+      "Height": 240
+    },
+    {
+      "FileName": "113.png",
+      "SpriteName": "CreditsTree_Sprite",
+      "Index": 0,
+      "PosX": 0,
+      "PosY": 534,
+      "Width": 151,
+      "Height": 240
+    },
+    {
+      "FileName": "114.png",
+      "SpriteName": "StartRoomTree2Dark_Sprite",
+      "Index": 0,
+      "PosX": 152,
+      "PosY": 534,
+      "Width": 152,
+      "Height": 240
+    },
+    {
+      "FileName": "115.png",
+      "SpriteName": "CarnivalTent_Sprite",
+      "Index": 0,
+      "PosX": 305,
+      "PosY": 700,
+      "Width": 218,
+      "Height": 235
+    }
+  ]
+}
